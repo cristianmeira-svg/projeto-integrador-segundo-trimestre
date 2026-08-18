@@ -3,54 +3,386 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Integrador - IFA</title>
+    <title>Disco de Newton — A ciência por trás das cores e da luz</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="cabecalho">
-        <div class="logo-titulo">
-            <h1>Projeto Integrador</h1>
-            <span>IFA</span>
-        </div>
-        
-        <nav class="menu-navegacao">
-            <a href="#programacao" class="botao-nav">Programação</a>
-            <a href="#robotica" class="botao-nav">Robótica</a>
-            <a href="#fisica" class="botao-nav">Física Tecnociência</a>
+    <!-- NAV / MENU FIXO -->
+    <header class="navbar">
+        <div class="logo">DISCO DE NEWTON</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#oque-e">O que é</a></li>
+                <li><a href="#funcionamento">Funcionamento</a></li>
+                <li><a href="#fisica">Física</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#prisma">Prisma vs Disco</a></li>
+                <li><a href="#experimento">Experimento</a></li>
+                <li><a href="#interativo">Efeito Visual</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#mitos">Mitos e Verdades</a></li>
+                <li><a href="#importancia">Importância</a></li>
+                <li><a href="#fontes">Fontes</a></li>
+            </ul>
         </nav>
     </header>
-    <main class="banner">
-      <img src="Gemini_Generated_Image_s8y2c1s8y2c1s8y2.png" alt="">
-    </main>
-    <section class="projeto-robotica">
-  <div class="container-robotica">
-    
-    <div class="conteudo-robotica">
-      <span class="tag-robotica">Projeto de Robótica</span>
-      <h2>A Roda de Newton</h2>
-      <p>
-        Em sala de aula, exploramos o fascinante conceito da mistura de cores através da <strong>Roda de Newton</strong>. O experimento consiste em um disco dividido em setores com as cores do arco-íris que, ao girar em alta velocidade, desafia nossa percepção visual.
-      </p>
-      <p>
-        Para automatizar o processo, integramos a física à robótica: utilizamos um <strong>Arduino</strong> programado para controlar um <strong>motor DC</strong>, alcançando as rotações por minuto (RPM) necessárias para que as cores se fundam, fazendo o disco parecer branco.
-      </p>
-      
-      <ul class="detalhes-experimento">
-        <li><strong>Componentes:</strong> Arduino, Motor DC, Driver de Motor & Disco Colorido.</li>
-        <li><strong>Conceito:</strong> Ilusão de óptica e decomposição da luz.</li>
-      </ul>
-    </div>
 
-    <div class="visual-robotica">
-      <div class="disco-container">
-        <div class="disco-newton"></div>
-        <div class="motor-base"></div>
-      </div>
-      <p class="legenda-visual">Representação do motor DC com o disco de Newton</p>
-    </div>
+    <!-- 1. HERO / PÁGINA INICIAL -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>DISCO DE NEWTON</h1>
+                <h2>A ciência por trás das cores e da luz</h2>
+                <p>O Disco de Newton é um clássico experimento de óptica que demonstra visualmente como a sobreposição e a rápida alternância de cores do espectro visível enganam a percepção humana, combinando-se na mente para formar a sensação da luz branca.</p>
+                <a href="#oque-e" class="btn-primary">Explorar o experimento ↓</a>
+            </div>
+            <div class="hero-visual">
+                <div class="disco-container">
+                    <div class="disco-newton hero-disco">
+                        <div class="fatia f-vermelho"></div>
+                        <div class="fatia f-laranja"></div>
+                        <div class="fatia f-amarelo"></div>
+                        <div class="fatia f-verde"></div>
+                        <div class="fatia f-azul"></div>
+                        <div class="fatia f-anil"></div>
+                        <div class="fatia f-violeta"></div>
+                        <div class="centro-disco"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  </div>
-</section>
+    <!-- 2. O QUE É O DISCO DE NEWTON? -->
+    <section id="oque-e" class="section-container">
+        <h2 class="section-title">O que é o Disco de Newton?</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Definição e Propósito</h3>
+                <p>O Disco de Newton é um dispositivo mecânico-óptico composto por um círculo dividido em setores radiais, cada um pintado com uma das cores primárias ou secundárias que compõem o espectro da luz solar (vermelho, laranja, amarelo, verde, azul, anil e violeta).</p>
+                <p>Sua finalidade é demonstrar o princípio da <strong>síntese aditiva indireta</strong> por meio do fenômeno fisiológico da persistência retiniana.</p>
+            </div>
+            <div class="card">
+                <h3>Por que ele possui várias cores?</h3>
+                <p>O disco reproduz a sequência contínua do espectro visível. Quando parado, a luz reflete de forma independente em cada pigmento, permitindo ao sistema nervoso identificar cada comprimento de onda separadamente.</p>
+                <p>Ao girar em alta velocidade, as imagens individuais de cada cor se sobrepõem na retina antes que o cérebro consiga processá-las individualmente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. COMO ELE FUNCIONA? -->
+    <section id="funcionamento" class="section-container bg-alt">
+        <h2 class="section-title">Como Ele Funciona?</h2>
+        <p class="section-subtitle">O processo de fusão visual passo a passo</p>
+        
+        <div class="grid-4">
+            <div class="card card-step">
+                <div class="step-num">1</div>
+                <h3>Disco Parado</h3>
+                <p>Cada pigmento reflete seu próprio comprimento de onda específico. Os fotorreceptores dos olhos captam o vermelho, verde e azul separadamente sem interferência temporal.</p>
+            </div>
+            <div class="card card-step">
+                <div class="step-num">2</div>
+                <h3>Rotação Inicial</h3>
+                <p>Com o início da rotação, as bordas das cores começam a se desfocar. O cérebro nota o movimento, mas ainda distingue transições de tom.</p>
+            </div>
+            <div class="card card-step">
+                <div class="step-num">3</div>
+                <h3>Alta Velocidade</h3>
+                <p>Superando a frequência crítica de fusão (aproximadamente 10 a 16 quadros por segundo), o olho retém a imagem de uma cor enquanto a próxima já ocupa o mesmo ponto no campo visual.</p>
+            </div>
+            <div class="card card-step">
+                <div class="step-num">4</div>
+                <h3>Mistura Visual</h3>
+                <p>Os impulsos elétricos enviados ao córtex visual se fundem. A combinação de todos os comprimentos de onda estimula simultaneamente os cones oculares, resultando na percepção da cor branca (ou cinza-claro).</p>
+            </div>
+        </div>
+
+        <div class="card shadow-glow mt-4">
+            <h3>O Fenômeno da Persistência Retiniana</h3>
+            <p>A percepção visual não é instantânea. O olho humano retém uma imagem na retina por aproximadamente 1/16 de segundo após a fonte de luz ter desaparecido. Se diferentes estímulos luminosos atingem o mesmo ponto retiniano em um intervalo menor do que essa janela temporal, o cérebro interpreta esses sinais de forma acumulativa, unindo todas as cores em uma só.</p>
+        </div>
+    </section>
+
+    <!-- 4. A FÍSICA DAS CORES -->
+    <section id="fisica" class="section-container">
+        <h2 class="section-title">A Física das Cores e da Luz</h2>
+        
+        <div class="grid-2">
+            <div class="card">
+                <h3>O Espectro Visível</h3>
+                <p>A luz é uma onda eletromagnética. O "espectro visível" é a estreita faixa de frequências que o olho humano consegue detectar, estendendo-se aproximadamente de 380 nm (violeta) a 750 nm (vermelho).</p>
+                <div class="espectro-bar"></div>
+                <div class="espectro-labels">
+                    <span>380nm (Violeta)</span>
+                    <span>750nm (Vermelho)</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Comprimento de Onda e Frequência</h3>
+                <p>A cor de um feixe luminoso é determinada pela sua frequência ($\nu$) e pelo seu comprimento de onda ($\lambda$), relacionados pela equação $c = \lambda \cdot \nu$, onde $c$ é a velocidade da luz. Cores próximas do violeta possuem maior frequência e menor comprimento de onda; cores próximas do vermelho possuem menor frequência e maior comprimento de onda.</p>
+            </div>
+        </div>
+
+        <div class="grid-2 mt-4">
+            <div class="card">
+                <h3>Síntese Aditiva vs. Subtrativa</h3>
+                <p><strong>Mistura Aditiva (Luz):</strong> Ao somar diferentes fontes de luz de comprimentos de onda variados, mais energia é adicionada, resultando no branco (ex: monitores, projeções e o Disco de Newton).</p>
+                <p><strong>Mistura Subtrativa (Pigmentos):</strong> Tintas e corantes absorvem (subtraem) comprimentos de onda e refletem apenas outros. Ao misturar todas as tintas físicas, obtém-se o preto ou marrom escuro.</p>
+            </div>
+            <div class="card">
+                <h3>Fisiologia do Olho Humano</h3>
+                <p>Nossa retina possui fotorreceptores chamados <strong>cones</strong>, divididos em três tipos com sensibilidades máximas a diferentes frequências de luz: vermelho (L), verde (M) e azul (S). A combinação dos sinais enviados por esses três tipos de cones ao cérebro cria todo o espectro de cores que percebemos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ISAAC NEWTON -->
+    <section id="historia" class="section-container bg-alt">
+        <h2 class="section-title">Isaac Newton e a Óptica</h2>
+        <div class="grid-2 align-center">
+            <div class="card">
+                <h3>Quem foi Sir Isaac Newton?</h3>
+                <p>Sir Isaac Newton (1642–1727) foi um matemático, físico, astrônomo e teólogo inglês, amplamente reconhecido como um dos cientistas mais influentes de todos os tempos. Entre suas vastas contribuições estão as Leis do Movimento, a Lei da Gravitação Universal e o desenvolvimento do Cálculo Infinito.</p>
+                <p>Em 1704, Newton publicou a obra <em>Opticks</em>, compilando suas pesquisas fundamentais sobre a refração, dispersão e composição da luz branca.</p>
+            </div>
+            <div class="card card-highlight">
+                <h3>A Verdade Histórica sobre o Disco</h3>
+                <p><strong>Precisão Histórica:</strong> Newton não inventou o disco circular colorido da forma exata como o construímos nas escolas hoje. Seus experimentos primordiais utilizavam <strong>prismas de vidro</strong> para decompor a luz solar em suas cores componentes e, em seguida, um segundo prisma invertido para reagrupá-las.</p>
+                <p>A criação do disco giratório é atribuída a demonstrações posteriores e aperfeiçoamentos pedagógicos criados por outros físicos (como Edmond Becquerel e Joseph Plateau) para ilustrar os princípios expostos por Newton em <em>Opticks</em>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PRISMA E DISCO DE NEWTON -->
+    <section id="prisma" class="section-container">
+        <h2 class="section-title">Prisma vs. Disco de Newton</h2>
+        <p class="section-subtitle">Processos inversos de decomposição e síntese</p>
+
+        <div class="grid-2">
+            <div class="card prisma-card">
+                <div class="badge">Decomposição</div>
+                <h3>O Prisma de Vidro</h3>
+                <div class="diagrama-prisma">
+                    <div class="raio-brancov"></div>
+                    <div class="prisma-triangulo"></div>
+                    <div class="feixe-espectro"></div>
+                </div>
+                <p><strong>Processo Físico (Refração):</strong> A luz branca incide no prisma e sofre refração. Como cada comprimento de onda possui um índice de refração ligeiramente diferente no vidro, as cores são separadas fisicamente no espaço.</p>
+            </div>
+
+            <div class="card disco-card">
+                <div class="badge">Recombinação</div>
+                <h3>O Disco de Newton</h3>
+                <div class="diagrama-disco">
+                    <div class="disco-newton mini-disco">
+                        <div class="fatia f-vermelho"></div>
+                        <div class="fatia f-laranja"></div>
+                        <div class="fatia f-amarelo"></div>
+                        <div class="fatia f-verde"></div>
+                        <div class="fatia f-azul"></div>
+                        <div class="fatia f-anil"></div>
+                        <div class="fatia f-violeta"></div>
+                        <div class="centro-disco"></div>
+                    </div>
+                </div>
+                <p><strong>Processo Fisiológico (Fusão):</strong> As cores refletidas pelo disco entram em sequência contínua nos olhos. O cérebro acumula a informação luminosa e recombina visualmente os comprimentos de onda na mente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. EXPERIMENTO -->
+    <section id="experimento" class="section-container bg-alt">
+        <h2 class="section-title">Faça Seu Próprio Disco de Newton</h2>
+        
+        <div class="alert-box">
+            ⚠️ <strong>Aviso de Segurança:</strong> Ao manusear tesouras, compassos, palitos ou objetos pontiagudos, peça o auxílio de um adulto ou professor.
+        </div>
+
+        <div class="grid-2 mt-4">
+            <div class="card">
+                <h3>Materiais Necessários</h3>
+                <ul class="lista-materiais">
+                    <li>Um pedaço de papelão firme ou papel cartão</li>
+                    <li>Uma folha de papel sulfite branca</li>
+                    <li>Régua, lápis e compasso (ou um copo para moldar)</li>
+                    <li>Lápis de cor ou canetinhas (Vermelho, Laranja, Amarelo, Verde, Azul, Anil, Violeta)</li>
+                    <li>Tesoura sem ponta e cola</li>
+                    <li>Barbante resistente (aprox. 80 cm) ou um lápis/palito para eixo</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Passo a Passo de Construção</h3>
+                <ol class="lista-passos">
+                    <li><strong>Traçado:</strong> Desenhe um círculo de aproximadamente 10 a 15 cm de diâmetro no papelão e na folha branca. Recorte ambos.</li>
+                    <li><strong>Divisão:</strong> Divida o círculo branco em 7 setores iguais (aproximadamente $51,4^\circ$ para cada setor) usando a régua e lápis.</li>
+                    <li><strong>Pintura:</strong> Pinte os setores em ordem: Vermelho, Laranja, Amarelo, Verde, Azul, Anil e Violeta. Cole a folha no papelão.</li>
+                    <li><strong>Montagem:</strong> Faça dois pequenos furos no centro do disco, separados por cerca de 1 cm.</li>
+                    <li><strong>Acionamento:</strong> Passe o barbante pelos dois furos e dê um nó nas pontas, formando um laço.</li>
+                    <li><strong>Execução:</strong> Gire o disco para torcer o barbante e depois puxe as pontas para fazê-lo girar em altíssima velocidade. Observe as cores se fundirem!</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. DISCO INTERATIVO CSS -->
+    <section id="interativo" class="section-container">
+        <h2 class="section-title">Observe o Efeito Visual (Animação CSS)</h2>
+        <p class="section-subtitle">Simulação mecânica de aceleração e desaceleração cíclica sem JavaScript</p>
+
+        <div class="interactive-stage">
+            <div class="disco-wrapper">
+                <div class="disco-newton disco-animated">
+                    <div class="fatia f-vermelho"></div>
+                    <div class="fatia f-laranja"></div>
+                    <div class="fatia f-amarelo"></div>
+                    <div class="fatia f-verde"></div>
+                    <div class="fatia f-azul"></div>
+                    <div class="fatia f-anil"></div>
+                    <div class="fatia f-violeta"></div>
+                    <div class="overlay-branco"></div>
+                    <div class="centro-disco"></div>
+                </div>
+            </div>
+            <div class="interactive-info">
+                <h3>O que está acontecendo acima?</h3>
+                <p>Esta animação foi construída pura e exclusivamente usando a regra <code>@keyframes</code> do CSS3. Ela alterna ciclos de aceleração e desaceleração.</p>
+                <p>Quando a rotação atinge a velocidade máxima, um efeito de desfoque radial (blur) e transparência síncrona é acionado, reproduzindo com precisão como o cérebro humano percebe o tom esbranquiçado ao tentar integrar os impulsos luminosos rápidos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CURIOSIDADES -->
+    <section id="curiosidades" class="section-container bg-alt">
+        <h2 class="section-title">Curiosidades Científicas</h2>
+        <div class="grid-3">
+            <div class="card card-curiosidade">
+                <span class="num-badge">01</span>
+                <h4>Anus Mirabilis</h4>
+                <p>Em 1666, devido à Peste Negra, a Universidade de Cambridge fechou. Newton ficou isolado em sua fazenda e, aos 23 anos, realizou suas descobertas mais revolucionárias sobre óptica e gravidade.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">02</span>
+                <h4>O Arco-Íris</h4>
+                <p>O arco-íris é o Disco de Newton da natureza. Cada gota de chuva atua como um minúsculo prisma de água, refratando e refletindo a luz do Sol.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">03</span>
+                <h4>Cinematografia</h4>
+                <p>A ilusão de movimento no cinema e na TV depende do mesmo princípio do disco: a persistência visual, que une 24 ou 60 quadros estáticos por segundo em uma imagem fluida.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">04</span>
+                <h4>Comprimento Invisível</h4>
+                <p>Além do vermelho e do violeta, a luz se estende para faixas que não enxergamos: o Infravermelho (calor) e o Ultravioleta (radiação de alta energia).</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">05</span>
+                <h4>Velocidade da Luz</h4>
+                <p>A luz viaja a aproximadamente $300.000 \text{ km/s}$ no vácuo. No vidro, sua velocidade diminui ligeiramente, permitindo que a refração aconteça.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">06</span>
+                <h4>Por que 7 Cores?</h4>
+                <p>Newton definiu 7 cores no espectro por analogia com as 7 notas da escala musical ocidental, uma influência do pensamento místico-filosófico de sua época.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">07</span>
+                <h4>A Cor Cinza</h4>
+                <p>Na prática, o Disco de Newton girando raramente parece puramente branco. Ele resulta em um cinza-claro ou bege devido às imperfeições dos pigmentos e da iluminação ambiente.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">08</span>
+                <h4>Visão Animal</h4>
+                <p>Cães e gatos possuem apenas dois tipos de cones (visão dicromática), enquanto algumas aves e a lagosta-manteiga possuem até 16 tipos fotorreceptores!</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">09</span>
+                <h4>Telescópio Refletor</h4>
+                <p>Incomodado com a aberração cromática (distorção de cores) nas lentes dos telescópios da época, Newton inventou o telescópio refletor baseado em espelhos.</p>
+            </div>
+            <div class="card card-curiosidade">
+                <span class="num-badge">10</span>
+                <h4>Energia da Luz</h4>
+                <p>A luz azul carrega mais energia por fóton do que a luz vermelha. É por isso que luzes ultravioletas podem causar queimaduras na pele e luzes vermelhas não.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. MITOS E VERDADES -->
+    <section id="mitos" class="section-container">
+        <h2 class="section-title">Mitos e Verdades</h2>
+        <div class="grid-2">
+            <div class="card myth-card">
+                <div class="tag-myth">MITO</div>
+                <h3>"O Disco de Newton mistura as tintas fisicamente quando gira."</h3>
+                <p><strong>Falso.</strong> As tintas e pigmentos continuam exatamente nos mesmos lugares no papel. O que se mistura são os impulsos luminosos captados pelo olho humano em um curto intervalo de tempo. A fusão ocorre na retina e no cérebro, não no papel.</p>
+            </div>
+            <div class="card truth-card">
+                <div class="tag-truth">VERDADE</div>
+                <h3>"A luz branca do Sol é composta por todas as cores visíveis."</h3>
+                <p><strong>Verdadeiro.</strong> A luz solar que percebemos como incolor ou levemente amarelada é uma mistura policromática contendo simultaneamente todos os comprimentos de onda do espectro visível.</p>
+            </div>
+            <div class="card myth-card">
+                <div class="tag-myth">MITO</div>
+                <h3>"Qualquer disco colorido fica perfeitamente branco-neve ao girar."</h3>
+                <p><strong>Falso.</strong> Como os pigmentos de tintas normais absorvem parte da luz (síntese subtrativa), a quantidade de luz refletida nunca é $100\%$. Por isso, a cor percebida costuma ser um cinza claro ou esbranquiçado, e varia com a proporção das cores e a luz do ambiente.</p>
+            </div>
+            <div class="card truth-card">
+                <div class="tag-truth">VERDADE</div>
+                <h3>"Newton usou prismas para provar que a cor é uma propriedade da luz, não do vidro."</h3>
+                <p><strong>Verdadeiro.</strong> Antes de Newton, acreditava-se que o vidro dos prismas "coloria" a luz pura. Ele provou que o vidro apenas separava componentes que já estavam presentes na luz original.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. IMPORTÂNCIA PARA A CIÊNCIA -->
+    <section id="importancia" class="section-container bg-alt">
+        <h2 class="section-title">Importância para a Ciência e Aprendizado</h2>
+        <div class="card shadow-glow">
+            <p>O Disco de Newton é um dos exemplos mais emblemáticos de como o <strong>método científico</strong> utiliza demonstrações simples para ilustrar conceitos complexos. Suas principais contribuições educacionais incluem:</p>
+            <ul class="bullet-list">
+                <li><strong>Compreensão da Natureza da Luz:</strong> Quebra o senso comum intuitivo de que a luz branca é "pura" e "simples", mostrando que ela é uma onda policromática complexa.</li>
+                <li><strong>Divisão entre Física e Fisiologia:</strong> Ensina a diferenciar o fenômeno físico (comprimento de onda da luz) do fenômeno biológico (percepção de cores pelos cones e cérebro).</li>
+                <li><strong>Estímulo à Ciência Prática:</strong> Permite que alunos de qualquer idade construam um dispositivo de baixo custo e testem hipóteses sobre velocidade, luz e percepção em sala de aula.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 12. CONCLUSÃO -->
+    <section class="section-container text-center">
+        <h2 class="section-title">Conclusão</h2>
+        <div class="card content-narrow margin-center">
+            <p>O Disco de Newton permanece, mesmo séculos após sua concepção conceitual, como uma das pontes mais elegantes entre a física teórica da luz e a biologia da visão humana.</p>
+            <p>Ele nos lembra que a realidade percebida pelos nossos sentidos é o resultado de uma fascinante interação entre leis físicas universais e o modo como nosso corpo interpreta o mundo ao nosso redor.</p>
+            <blockquote class="quote-box">
+                "Se enxerguei mais longe, foi por estar sobre os ombros de gigantes."
+                <cite>— Sir Isaac Newton</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- 13. FONTES E REFERÊNCIAS -->
+    <section id="fontes" class="section-container bg-alt">
+        <h2 class="section-title">Fontes e Referências Acadêmicas</h2>
+        <div class="card content-narrow margin-center">
+            <ul class="fontes-list">
+                <li><strong>Universidade de São Paulo (USP)</strong> — Instituto de Física: <em>Experimentos e Demonstrações sobre Óptica e Luz</em>.</li>
+                <li><strong>Universidade Estadual de Campinas (UNICAMP)</strong> — Laboratório de Ensino de Física: <em>Persistência da Visão e Espectro Luminoso</em>.</li>
+                <li><strong>Encyclopædia Britannica</strong> — Artigo: <em>Sir Isaac Newton e a teoria das cores (Opticks, 1704)</em>.</li>
+                <li><strong>Halliday, Resnick, Walker</strong> — <em>Fundamentos de Física: Óptica e Física Moderna</em> (Vol. 4). Editora LTC.</li>
+                <li><strong>Museu de Ciência da Universidade de Coimbra</strong> — Acervo histórico de instrumentos de demonstração científica.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Projeto Escolar Demonstrativo — Feira de Ciências e Óptica Física</p>
+        <p>Desenvolvido exclusivamente com HTML5 & CSS3 Puros (Sem JavaScript)</p>
+    </footer>
+
 </body>
 </html>
